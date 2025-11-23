@@ -1,0 +1,31 @@
+﻿@model Assign1VetClinic.Models.Pet
+
+<h2>Edit Pet</h2>
+
+<form asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label asp-for="MicrochipId"></label>
+        <input asp-for="MicrochipId" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Species"></label>
+        <input asp-for="Species" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Vet Doctor</label>
+        <select asp-for="VetDoctorId" class="form-control"
+                asp-items="@(new SelectList(ViewBag.VetDoctorId, "Value", "Text"))">
+        </select>
+    </div>
+
+    <button class="btn btn-primary">Save</button>
+</form>

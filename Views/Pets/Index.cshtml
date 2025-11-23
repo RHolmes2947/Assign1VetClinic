@@ -1,0 +1,35 @@
+﻿@model IEnumerable<Assign1VetClinic.Models.Pet>
+
+<h2>Pets</h2>
+
+<p>
+    <a class="btn btn-primary" asp-action="Create">Add New Pet</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Microchip</th>
+            <th>Name</th>
+            <th>Species</th>
+            <th>Vet Doctor</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.MicrochipId</td>
+                <td>@p.Name</td>
+                <td>@p.Species</td>
+                <td>@p.VetDoctor?.Name</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@p.Id">Details</a> |
+                    <a asp-action="Edit" asp-route-id="@p.Id">Edit</a> |
+                    <a asp-action="Delete" asp-route-id="@p.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

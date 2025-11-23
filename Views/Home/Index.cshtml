@@ -1,0 +1,48 @@
+﻿@{
+    ViewData["Title"] = "Welcome";
+}
+
+<div class="container mt-5">
+
+    <div class="text-center">
+        <h1 class="display-3 fw-bold mb-3">Welcome to the Vet Clinic System</h1>
+
+        <p class="lead mb-4">
+            Manage veterinarians, pets, and medical profiles all in one place.
+        </p>
+
+        <div class="d-flex justify-content-center gap-3">
+
+            <a class="btn btn-primary btn-lg px-4" asp-controller="VetDoctors" asp-action="Index">
+                View Doctors
+            </a>
+
+            <a class="btn btn-success btn-lg px-4" asp-controller="Pets" asp-action="Index">
+                View Pets
+            </a>
+
+            <a class="btn btn-info btn-lg px-4 text-white" asp-controller="PetProfiles" asp-action="Index">
+                Pet Profiles
+            </a>
+
+        </div>
+    </div>
+
+    <hr class="my-5" />
+
+    <div class="row text-center">
+        <div class="col-md-4">
+            <h4 class="fw-bold">Veterinarians</h4>
+            <p>Manage doctor specialties, assignments, and availability.</p>
+        </div>
+        <div class="col-md-4">
+            <h4 class="fw-bold">Pets</h4>
+            <p>Track pet information including species, microchip, and assigned doctor.</p>
+        </div>
+        <div class="col-md-4">
+            <h4 class="fw-bold">Profiles</h4>
+            <p>Store medical notes, upload vet reports, and track health history.</p>
+        </div>
+    </div>
+
+</div>

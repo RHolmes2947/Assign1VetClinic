@@ -1,0 +1,24 @@
+﻿@model Assign1VetClinic.Models.PetProfile
+
+<h2>Create Pet Profile</h2>
+
+<form asp-action="Create" enctype="multipart/form-data">
+
+    <div class="form-group">
+        <label>Pet</label>
+        <select asp-for="PetId" asp-items="@(new SelectList(ViewBag.PetId, "Value", "Text"))" class="form-control"></select>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="VetNotes"></label>
+        <textarea asp-for="VetNotes" class="form-control" rows="5"></textarea>
+    </div>
+
+    <div class="form-group">
+        <label>Upload Notes File (.txt)</label>
+        <input type="file" name="notesFile" class="form-control" accept=".txt" />
+    </div>
+
+    <button class="btn btn-success">Create</button>
+
+</form>

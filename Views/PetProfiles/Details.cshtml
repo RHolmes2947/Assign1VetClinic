@@ -1,0 +1,13 @@
+﻿@model Assign1VetClinic.Models.PetProfile
+
+<h2>Profile Details</h2>
+
+<p><strong>Pet:</strong> @Model.Pet.Name</p>
+<p><strong>Vet Notes:</strong></p>
+
+<pre>@Model.VetNotes</pre>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</p>
